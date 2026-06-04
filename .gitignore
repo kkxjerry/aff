@@ -33,10 +33,10 @@ checkpoints/
 *.pt
 *.ckpt
 *.onnx
-data/
-datasets/
-weights/
-model_weights/
+/data/
+/datasets/
+/weights/
+/model_weights/
 
 # Large / generated artifacts
 *.log
@@ -52,4 +52,3 @@ model_weights/
 *.tar.gz
 *.tgz
 *.7z
-
