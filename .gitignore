@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+._*
+
+# Experiment outputs
+runs/
+**/runs/
+logs/
+outputs/
+checkpoints/
+
+# Model weights and datasets
+*.pth
+*.pt
+*.ckpt
+*.onnx
+data/
+datasets/
+weights/
+model_weights/
+
+# Large / generated artifacts
+*.log
+*.out
+*.err
+*.jsonl
+*.csv
+*.npy
+*.npz
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
